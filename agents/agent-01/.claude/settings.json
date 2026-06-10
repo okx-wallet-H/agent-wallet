@@ -1,0 +1,15 @@
+{
+  "trustAll": true,
+  "permissions": {
+    "allow": [
+      "Bash(onchainos *)",
+      "Bash(curl *)",
+      "Bash(whoami)",
+      "Bash(date)",
+      "Read(*)",
+      "WebSearch(*)",
+      "WebFetch(*)",
+      "Skill(onchainos-skills:*)"
+    ]
+  }
+}
